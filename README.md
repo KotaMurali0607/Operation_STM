@@ -30,17 +30,22 @@ This project is built using **C#, ASP.NET Web API, Entity Framework, and SQL Ser
 
 SmartTaskManager
 │
+
 ├── Controllers
-│   └── TaskController.cs
+│└── TaskController.cs
 │
+
 ├── Models
-│   └── TaskItem.cs
+│ └── TaskItem.cs
 │
+
 ├── Data
 │   └── ApplicationDbContext.cs
 │
+
 ├── Migrations
 │
+
 └── Program.cs
 
 
