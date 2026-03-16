@@ -1,0 +1,6 @@
+@Operation_STM_HostAddress = http://localhost:5133
+
+GET {{Operation_STM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
